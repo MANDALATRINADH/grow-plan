@@ -1,0 +1,23 @@
+{
+  "source": "Local laptop test file (not an official RRB release)",
+  "year": "2024",
+  "shift": "Shift 1",
+  "questions": [
+    {
+      "id": "demo-1",
+      "subject": "Mathematics",
+      "question": "A train travels 120 km in 2 hours. What is its average speed in km/h?",
+      "options": ["40", "50", "60", "70"],
+      "correctIndex": 2,
+      "explanation": "120 / 2 = 60 km/h."
+    },
+    {
+      "id": "demo-2",
+      "subject": "General Science",
+      "question": "Which SI unit is used to measure electric resistance?",
+      "options": ["Volt", "Ampere", "Ohm", "Watt"],
+      "correctIndex": 2,
+      "explanation": "Resistance is measured in Ohms."
+    }
+  ]
+}
