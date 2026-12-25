@@ -1,0 +1,18 @@
+{
+    "slot":  "mock-14",
+    "source":  "RRB NTPC CBT-1",
+    "year":  "2021",
+    "shift":  "Shift 2 - Pending official PDF verification",
+    "targetQuestions":  100,
+    "pattern":  {
+                    "General Awareness":  40,
+                    "Mathematics":  30,
+                    "General Intelligence \u0026 Reasoning":  30
+                },
+    "referenceLinks":  [
+                           "https://rank.qmaths.in/rrb-previous-year-question-paper-pdf-download",
+                           "https://www.adda247.com/jobs/rrb-ntpc-previous-year-question-paper/",
+                           "https://github.com/pdfdwl/PDF_Download/blob/main/README.md"
+                       ],
+    "status":  "draft-skeleton"
+}
