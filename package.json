@@ -1,0 +1,8 @@
+{
+    "name":  "railway-prep",
+    "version":  "1.0.0",
+    "private":  true,
+    "scripts":  {
+                    "validate:pyq":  "node scripts/validate-pyq.mjs pyq-imports"
+                }
+}
