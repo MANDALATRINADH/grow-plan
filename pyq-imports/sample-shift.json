@@ -1,0 +1,33 @@
+{
+  "source": "RRB NTPC CBT-1",
+  "year": "2022",
+  "shift": "Shift 1 - Placeholder (replace with verified PYQs)",
+  "questions": [
+    {
+      "id": "ntpc-2022-s1-q001",
+      "subject": "Mathematics",
+      "question": "Replace with the exact previous-year question text from your official RRB shift sheet.",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add the verified calculation or official key note here."
+    },
+    {
+      "id": "ntpc-2022-s1-q002",
+      "subject": "General Science",
+      "question": "Replace with a verified Group D or NTPC science question.",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Add a concise NCERT/RRB-backed explanation."
+    }
+  ]
+}

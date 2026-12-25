@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { STUDY_RESOURCES } from '../data/resources';
 
 const SAMPLE_PYQ_JSON = `{
   "source": "Official RRB Response Sheet",
@@ -67,6 +68,20 @@ export default function Pyqs() {
           </pre>
         </div>
       </div>
+      <section className="card" style={{ marginTop: '1.5rem' }}>
+        <h2>External PYQ & Syllabus Repositories</h2>
+        <p>Verify answers against official RRB keys, convert to JSON in <code>pyq-imports/</code>, and run <code>npm run validate:pyq</code> before importing.</p>
+        <div style={{ display: 'grid', gap: '0.75rem', marginTop: '1rem' }}>
+          {STUDY_RESOURCES.map((item) => (
+            <div key={item.id} style={{ padding: '0.75rem', border: '1px solid var(--border, #334155)', borderRadius: '8px' }}>
+              <div style={{ fontWeight: 600 }}>
+                <a href={item.url} target="_blank" rel="noreferrer">{item.title}</a>
+              </div>
+              <div style={{ fontSize: '0.85rem', opacity: 0.8 }}>{item.category} — {item.note}</div>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
